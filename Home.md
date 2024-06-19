@@ -3,7 +3,7 @@
 <br/>
 
 # Welcome
-Thank you for your interest in volunteering with the Carleton Computer Science Society (CCSS)! This guide will help you get involved and contribute to our vibrant community.
+Thank you for your interest in volunteering with the Carleton Computer Science Society (CCSS)! This guide will show you how to get involved and participate within our community.
 
 # Glossary
 
