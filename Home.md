@@ -14,9 +14,9 @@ Thank you for your interest in volunteering with the Carleton Computer Science S
 - [5. Design & Brand Identity](https://github.com/CarletonComputerScienceSociety/volunteers/wiki/5.-Design-&-Brand-Identity)
 
 # Contacts
-💬 Discord: https://discord.gg/fvdmVyZbJx
-🌐 Website: http://ccss.carleton.ca/
-📸 Instagram: https://instagram.com/carletoncss
-📘 Facebook: https://facebook.com/CarletonComputerScienceSociety
-✉️ Email: info@ccss.carleton.ca
+* 💬 Discord: https://discord.gg/fvdmVyZbJx
+* 🌐 Website: http://ccss.carleton.ca/
+* 📸 Instagram: https://instagram.com/carletoncss
+* 📘 Facebook: https://facebook.com/CarletonComputerScienceSociety
+* ✉️ Email: info@ccss.carleton.ca
 
