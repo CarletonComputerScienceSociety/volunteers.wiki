@@ -12,6 +12,7 @@ Thank you for your interest in volunteering with the Carleton Computer Science S
 3. [Events & Procedures](https://github.com/CarletonComputerScienceSociety/volunteers/wiki/3.-Events-&-Procedures)
 4. [Community & Lounge](https://github.com/CarletonComputerScienceSociety/volunteers/wiki/4.-Community-&-Lounge)
 5. [Design & Brand Identity](https://github.com/CarletonComputerScienceSociety/volunteers/wiki/5.-Design-&-Brand-Identity)
+6. [Publications & Resources](https://github.com/CarletonComputerScienceSociety/volunteers/wiki/6.-Publications-&-Resources)
 
 # Contacts
 * 💬 Discord: https://discord.gg/fvdmVyZbJx
