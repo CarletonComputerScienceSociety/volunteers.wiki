@@ -13,6 +13,7 @@ Thank you for your interest in volunteering with the Carleton Computer Science S
 4. [Community & Lounge](https://github.com/CarletonComputerScienceSociety/volunteers/wiki/4.-Community-&-Lounge)
 5. [Design & Brand Identity](https://github.com/CarletonComputerScienceSociety/volunteers/wiki/5.-Design-&-Brand-Identity)
 6. [Publications & Resources](https://github.com/CarletonComputerScienceSociety/volunteers/wiki/6.-Publications-&-Resources)
+7. [Tech & Development](https://github.com/CarletonComputerScienceSociety/volunteers/wiki/7.-Tech-&-Development)
 
 # Contacts
 * 💬 [Discord](https://discord.gg/fvdmVyZbJx)
