@@ -19,5 +19,5 @@ Thank you for your interest in volunteering with the Carleton Computer Science S
 * 🌐 [Website](http://ccss.carleton.ca/)
 * 📸 [Instagram](https://instagram.com/carletoncss)
 * 📘 [Facebook](https://facebook.com/CarletonComputerScienceSociety)
-* ✉️ [Email](info@ccss.carleton.ca)
+* ✉️ [Email](info@ccss.carleton.ca): info@ccss.carleton.ca
 
