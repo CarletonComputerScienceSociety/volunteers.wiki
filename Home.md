@@ -5,8 +5,6 @@
 # Welcome
 Thank you for your interest in volunteering with the Carleton Computer Science Society (CCSS)! This guide will show you how to get involved and participate within our community.
 
-# Appendix
-
 1. [Getting Started](https://github.com/CarletonComputerScienceSociety/volunteers/wiki/1.-Getting-Started)
 2. [The Organization](https://github.com/CarletonComputerScienceSociety/volunteers/wiki/2.-The-Organization)
 3. [Events & Procedures](https://github.com/CarletonComputerScienceSociety/volunteers/wiki/3.-Events-&-Procedures)
